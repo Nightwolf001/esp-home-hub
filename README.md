@@ -1,4 +1,4 @@
-# fing
+# esp-home-hub
 
 A DIY smart home assistant and family intercom: ESP32 room terminals (mic, speaker, camera) talking to a hub that does the thinking.
 
